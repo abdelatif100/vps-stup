@@ -48,3 +48,11 @@ Save and exit (Press Ctrl + O, Enter, then Ctrl + X).
 ```
 systemctl restart code-server@root
 ```
+## Install Claude Code
+```
+curl -fsSL https://claude.ai/install.sh | bash
+```
+## opencode
+```
+curl -fsSL https://opencode.ai/install | bash
+```
