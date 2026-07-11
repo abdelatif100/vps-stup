@@ -48,6 +48,10 @@ Save and exit (Press Ctrl + O, Enter, then Ctrl + X).
 ```
 systemctl restart code-server@root
 ```
+## install ollama
+```
+curl -fsSL https://ollama.com/install.sh | sh
+```
 ## Install Claude Code
 ```
 curl -fsSL https://claude.ai/install.sh | bash
